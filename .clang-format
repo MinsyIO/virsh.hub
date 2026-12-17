@@ -1,0 +1,11 @@
+BasedOnStyle: GNU
+IndentWidth: 2
+TabWidth: 2
+UseTab: Never
+ColumnLimit: 100
+SpaceBeforeParens: Always
+BreakBeforeBraces: GNU
+AlwaysBreakAfterReturnType: TopLevelDefinitions
+AlignAfterOpenBracket: Align
+PointerAlignment: Right
+Standard: c++20
